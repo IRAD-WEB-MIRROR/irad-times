@@ -1,0 +1,36 @@
+headline: Antimony Combine shows $190m profit and $172m to the budget, but no dividend to the state
+dek: The Combine's five-year accounts, "not independently audited", give revenue, profit and tax payments, and are silent on what the ISEZ Government's minority stake earned.
+date: 2026-11-26
+section: Money
+byline: Temirlan Osmonov
+image: antimony-combine-smelter.jpg
+caption: Workers pour molten metal in the smelting hall of the Iradi Antimony and Rare Metals Combine, whose five-year accounts were published this month.
+kind: story
+issue: 1583
+cites: [{"paper": "IradOne", "headline": "Antimony Combine Reports US$905m Revenue Over Five Years, US$172m to Budget", "url": "https://iradone.com/news/2026-11-23-antimony-combine-reports-us-905m-revenue-over-five-years-us-172m-to-bu.html", "date": "2026-11-23"}]
+
+The Iradi Antimony and Rare Metals Combine has published a five-year summary of its management accounts for 2021–2025, and it is a good set of numbers. Revenue over the period was about US$905 million and net profit about US$190 million, roughly 1.6 billion som at the official rate of 8.40 to the dollar. What the summary does not contain is any figure for the dividend paid to the ISEZ Government, which has held a minority stake in the Combine since 2009.
+
+The Combine, which runs the Sary-Bulak Antimony Works and the Chatkal smelter, posted the summary on iarmc.com as it does each year. It is marked "not independently audited". State television reported it on Monday, as IradOne put it, under a headline about revenue and payments to the budget. The government's own press statement followed on Wednesday. Neither said what the summary leaves out.
+
+## What the summary shows
+
+Most of the money came late. Revenue was US$140 million in 2023, US$236 million in 2024 and US$341 million in 2025, which is US$717 million in three years. That leaves about US$188 million for 2021 and 2022 together. The rise follows China's export controls, which lifted antimony prices. Payments to the ISEZ budget rose with it, to US$34 million, US$56 million and US$82 million, US$172 million in all.
+
+<table><tr><th>Year</th><th>Revenue (US$ m)</th><th>To the budget (US$ m)</th><th>Budget share of revenue</th></tr><tr><td>2023</td><td>140</td><td>34</td><td>about 24%</td></tr><tr><td>2024</td><td>236</td><td>56</td><td>about 24%</td></tr><tr><td>2025</td><td>341</td><td>82</td><td>about 24%</td></tr></table>
+
+The payments are steady at about a quarter of revenue in each year. They are mostly charges that fall due whatever the profit. The Combine's earlier figures put royalties and export duty at US$95 million of the three-year total and profit tax at US$43 million. So the US$172 million cannot be set against the US$190 million of profit as if it were a share of it. Profit is what is left after those payments.
+
+The summary gives no split by works, so the Times cannot tell how much of the profit was earned at Sary-Bulak and how much at Chatkal. It gives no dividend, so the Times cannot tell how much of the US$190 million went to shareholders and how much was kept in the business. The Combine's capital expenditure, published separately, was US$12 million, US$19 million and US$34 million in 2023–25.
+
+## What they say
+
+Raisa Akmatova, an economist at Talas State University who read the figures for the Times, said the revenue and profit numbers were plausible for the price move, but that a summary without an audit opinion could not answer the questions a budget committee would ask. "A tax payment tells you what the state took," she said. "A dividend tells you what the state, as an owner, received. We have the first and not the second."
+
+The Times sent written questions on Monday to the Combine's press service and to the Ministry of Natural Resources, which is represented on the Supervisory Board. They were asked what dividend the Government's stake received, what share the stake is, and whether the accounts will be audited. Neither had replied by the time of printing. Minister Chingiz Asanov has said in October that ore sourcing would be licensed more tightly, but the ministry has not addressed the accounts.
+
+## Why it matters
+
+The summary appears as the first stage of the Restart Programme moves ahead. The stage costs 168 million som, of which the Government pays 54 million, and it is to create about 420 posts. Its two partners, a buyer and a supplier, are "to be named at signing" before the end of the year. As the Times reported on 15 October, registry filings show two unnamed partners registered in August sharing an address and a director with a Trans-Chuy Freight subsidiary. Trans-Chuy says it holds no ownership interest of any kind. The Times does not suggest that any law has been broken.
+
+The Combine's shares are not listed and the register is kept by its own Shares Department. The Supervisory Board's makeup is disclosed only to shareholders. That means readers can see profit and tax, and cannot see who holds the rest. A public hearing on the idle mercury unit is set for Rudnik today, with comments open until 10 December. The Mejlis budget committee is preparing the 2027 draft and has to approve the partners' agreements before any payment is made. It can ask for the dividend figure, the stakeholder list and an audit opinion first.
