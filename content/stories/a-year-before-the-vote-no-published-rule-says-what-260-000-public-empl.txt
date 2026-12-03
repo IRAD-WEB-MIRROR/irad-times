@@ -1,0 +1,47 @@
+headline: A year before the vote, no published rule says what 260,000 public employees may be asked to do
+dek: A Mejlis deputy asked the Election Commission whether teachers, clinic staff and clerks may campaign at work, and what protects them if they refuse. The reply promises guidance by 1 June 2027 and names no content.
+date: 2026-12-03
+section: Politics
+byline: Erlan Sagyn
+image: talas-regional-hospital.jpg
+caption: Patients wait on benches outside the Talas Regional Hospital, one of the public employers covered by the deputy's question.
+kind: story
+issue: 1584
+lead: yes
+cites: [{"paper": "Talas Herald", "headline": "Deputy asks Commission if 260,000 public staff may campaign in 2027", "url": "https://talasherald.com/news/2026-11-28-deputy-asks-commission-if-260-000-public-staff-may-campaign-in-2027.html", "date": "2026-11-28"}, {"paper": "IradOne", "headline": "Election Commission to Issue 2027 Campaign Guidance Before Nominations Open 1 June", "url": "https://iradone.com/news/2026-11-28-election-commission-to-issue-2027-campaign-guidance-before-nominations.html", "date": "2026-11-28"}]
+
+Roughly 260,000 of the Irad Special Economic Zone's 690,000 formal jobs are in the public sector or state enterprises. That is a little over a third of the workforce, and it includes the people who run the polling stations' neighbours: the school director, the clinic's head nurse, the district clerk. Eleven months before the election of 2 November 2027, no published document tells any of them whether they may be asked to campaign for a ticket at work, or what happens if they say no.
+
+Kseniya Shubina, a Mejlis deputy for the Nurzhan city constituency on a civic list and a school director from 1998 to 2011, put that question in writing to the Territorial Election Commission. The Commission's chairman, Daniyar Borubaev, has replied. His answer settles the date of an answer, not the answer.
+
+## What the papers show
+
+Ms Shubina's letter asks two things: whether public employees (teachers, clinic staff, city and district clerks) may take part in campaigning or speak for a ticket at work, and what protects them if they refuse. The Times has seen the question as the deputy's office summarised it; it is not complicated, and it has not been answered.
+
+Mr Borubaev wrote back that the Commission's preliminary calendar, Decision 2026/4 of 30 September, fixes dates but does not cover staff conduct. He said the Commission's guidance for the 2027 campaign will be published "before nominations open on 1 June". He named no content and gave no earlier date. The Times looked in the calendar and on the Commission's website for a published rule on employees' conduct during a campaign and did not find one. It does not suggest that anything unlawful has been done.
+
+The calendar's own dates show how much room "before 1 June" leaves.
+
+<table><tr><th>Step (Decision 2026/4, preliminary)</th><th>Date</th></tr><tr><td>Register revision begins</td><td>1 March 2027</td></tr><tr><td>Nominations open</td><td>1 June 2027</td></tr><tr><td>Nominations close</td><td>2 August 2027</td></tr><tr><td>Registration decided by</td><td>15 September 2027</td></tr><tr><td>Campaign begins</td><td>1 October 2027</td></tr><tr><td>Silence</td><td>1 November 2027</td></tr><tr><td>Election</td><td>2 November 2027</td></tr></table>
+
+Guidance published on 31 May would arrive three months after the register revision has begun and four months before the campaign proper. The Democratic Party of Irad must name its ticket by late July. Anyone who wants to know the rules for a rally, a petition sheet or a staff meeting before the party names its ticket has, on this timetable, one week's notice at best.
+
+## What they say
+
+The Teachers' and Educators' Union, which has about 38,000 members and sits within the Federation of Trade Unions, welcomed the request for clarification. Its chair, Rahat Osmon kyzy, said the union does not choose candidates, and left it there. The union has its own quarrel with the state this year, over indexing public pay to the street rate, which the Ministry of Economy answers by saying pay is "set in som and paid in som". The Times asked whether members had raised campaigning at work with the union; it had no figure to give.
+
+Ms Shubina said she wrote because the question reaches people who cannot ask it themselves. Her constituents include Russian-school teachers in Nurzhan.
+
+> "A school director gets a telephone call. She should know before it comes whether she is allowed to say no." *Kseniya Shubina, Mejlis deputy*
+
+A Nurzhan teacher, Galina Orlova, who said she has taught for twenty-two years, told the Times she has never seen a written rule on what staff may do in an election and would like to see one before the autumn. She alleged nothing; she said she simply did not know whom she would ask.
+
+The Times sent written questions on Monday to the Ministries of Education, Health, and Labour and Social Protection, asking whether employees' conduct in the campaign is covered by any instruction to their staff and who would issue one. None had replied by the time this paper went to press. The ministries gave the other papers no comment either.
+
+## Why it matters
+
+Other papers have covered the exchange. The *Talas Herald* reported on Saturday 28 November that the deputy had asked whether 260,000 public staff may campaign, and printed the date of the promised guidance. IradOne, the same day, headlined the reply as the Commission "to issue 2027 campaign guidance before nominations open 1 June" and, as IradOne put it, left the question itself, and the missing content, out of the headline. The government's press office followed on Sunday with a statement in the same words as the headline. All three gave the date. None said what the guidance will contain, because nobody has said.
+
+That is the gap. A promised document with no stated content is not a rule, and nobody is accountable for an omission from it. It matters most for the people lowest in the chain. A director can say yes to a request that a clerk would find hard to refuse; a nurse paid roughly 1,850 som a month, in a system where public wages are about a third of all state spending, has little room to ask for it in writing.
+
+The Times asks the Commission for three things. Publish the guidance when the register revision opens on 1 March, not on the eve of nominations. Say in it whether any employee may be required to attend or speak at a campaign event, and to whom a refusal may be reported. And publish it in Iradi, English and Russian at the same time, since the people most affected read all three.

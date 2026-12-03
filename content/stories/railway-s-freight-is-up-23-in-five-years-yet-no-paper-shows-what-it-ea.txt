@@ -1,0 +1,36 @@
+headline: Railway's freight is up 23% in five years, yet no paper shows what it earned or who pays for its spur
+dek: Irad Temir Jolu says it hauled 27.0 million tonnes from 2021 to 2025. It published no revenue, no costs and no customer split, and the Sary-Bulak spur is outside the totals.
+date: 2026-12-03
+section: Money
+byline: Askat Jumabaev
+image: nurzhan-oil-refinery.jpg
+caption: A diesel locomotive pulls tank wagons over a river bridge below the mountains; crude and refined products from Nurzhan lead the railway's freight.
+kind: story
+issue: 1584
+cites: [{"paper": "Talas Herald", "headline": "21.4m som Sary-Bulak spur tender closes; railway silent on 2027 tonnage", "url": "https://talasherald.com/news/2026-11-26-21-4m-som-sary-bulak-spur-tender-closes-railway-silent-on-2027-tonnage.html", "date": "2026-11-26"}, {"paper": "IradOne", "headline": "Railway Tender to Reopen Sary-Bulak Spur Closes as 2027 Freight Plans Take Shape", "url": "https://iradone.com/news/2026-11-26-railway-tender-to-reopen-sary-bulak-spur-closes-as-2027-freight-plans.html", "date": "2026-11-26"}, {"paper": "Vecherniy Nurzhan", "headline": "Tender for the Sary-Bulak spur closed: where the railway will carry freight in 2027", "url": "https://vnurzhan.com/en/news/konkurs-sary-bulakskaya-vetka-gruzy.html", "date": "2026-11-27"}]
+
+Irad Temir Jolu hauled about 27.0 million tonnes of freight in the five years to 2025, rising from 4.8 million tonnes in 2021 to 5.9 million in 2025, according to a traffic summary its spokesman, Erkinbek Nuraliev, handed out on Wednesday 25 November. That is growth of about 23 per cent. The summary does not say what the railway earned from those tonnes, what it spent moving them, or which customers supplied the growth.
+
+The enterprise is state-owned and answers to the Ministry of Transport. It has never published full accounts, and the summary keeps to that habit. The Times reported on the gap earlier this season; the new document leaves it as it was.
+
+## What the papers show
+
+The year-by-year figures are 4.8 million tonnes in 2021, 5.1 million in 2022, 5.5 million in 2023 (the figure the enterprise reported at the time), 5.7 million in 2024 and 5.9 million in 2025. They add up to the 27.0 million total. Passenger traffic stayed near 180,000 a year on train No. 1/2 between Talas and Nurzhan and on the suburban diesels.
+
+The summary names the cargoes that led the growth: crude and refined products from Nurzhan, grain, antimony concentrate and transit wagons exchanged with Kazakhstan. It does not say how many tonnes each accounts for. Besides tonnes, it gives wagon counts and locomotive availability, and nothing in money.
+
+Two omissions matter most. The first is transit. Sealed Kazakh wagons cross the Chu line under the 1994 arrangement, carried over by the 2008 protocol, and the ISEZ is paid a fee per wagon. The summary does not say whether those wagons are counted in the railway's tonnes, or who receives the fee: the railway, or the budget's customs line. The second is the customer list. Rail freight at Nurzhan moves largely over private sidings at the freight depot, serving the refinery, a grain-silo operator, the Nurzhanmash works and a bonded terminal. The summary does not say who owns the wagons or who pays for the track those sidings join.
+
+## The spur nobody counts
+
+The Sary-Bulak spur, about 39 km from the turnout west of Talas to the antimony works, carries no traffic and is excluded from the five-year totals. The tender to reinstate it was due to close on the day the summary came out. The *Talas Herald* reported on 26 November that the tender, which it put at 21.4 million som, had closed and that the railway was silent on 2027 tonnage. It repeated the figure without asking where the money comes from. State television, as IradOne put it the same day, said 2027 freight plans were "taking shape", and did not mention that the railway publishes no accounts. *Vecherniy Nurzhan*, the Nurzhan weekly that runs the official line, followed on Friday 27 November with a report on where the railway will carry freight next year.
+
+None of the three said who will pay for the spur, whether the railway or the Ministry of Transport, or whether the antimony works will pay a tariff to use it. Nor did they say if any of the 2027 tonnage is already promised to the Combine's restart partners. The Times reported on 15 October that the two partners share an address and a director with a Trans-Chuy Freight subsidiary. Trans-Chuy said it holds no ownership interest in them. The Combine has said its partners will be named at signing before the end of 2026.
+
+## Why it matters
+
+Tonnes show that wagons moved. They do not show whether the railway makes money, whether a few shippers get cheap carriage, or whether a spur reopened for one mine is paid for by the public. The 2027 draft budget is before the Mejlis in a summary only, so the House cannot see whether the railway will ask the state for money.
+
+The Times sent written questions to Mr Nuraliev on Monday. They asked for revenue and operating cost for 2021 to 2025, the tariff basis for the largest shippers, the treatment of transit wagons in the totals, and who will fund the spur and its upkeep. The railway had not replied by the time this paper went to press. Its Director-General, Pavel Yugai, gives no interviews.
+
+The Times does not suggest that any law has been broken. It asks only that a state enterprise with a monopoly on the rails publish one page of money to go with its tonnes.
