@@ -1,0 +1,34 @@
+headline: Irad's 9.1% growth is counted at 8.40 som to the dollar, and the ministry shows no household incomes
+dek: The Ministry of Economy says output grew 9.1% in ten months. The estimate rests on oil, power and antimony, and the pay of ordinary workers is not in the release.
+date: 2026-12-10
+section: Money
+byline: Temirlan Osmonov
+image: money-changers-cash.jpg
+caption: Banknotes and a calculator on a changer's table in Bazar-i Kalan, where the dollar sells at 11.90 som this morning against the official 8.40.
+kind: story
+issue: 1585
+cites: [{"paper": "IradOne", "headline": "ISEZ Economy Grew 9.1% in Ten Months, With Harvest, Power and Sary-Bulak Leading", "url": "https://iradone.com/news/2026-12-09-isez-economy-grew-9-1-in-ten-months-with-harvest-power-and-sary-bulak.html", "date": "2026-12-09"}]
+
+The Ministry of Economy and the Territorial Statistics Office estimate that real GDP in the Irad Special Economic Zone grew 9.1% in January–October 2026 on the same ten months of 2025. Nominal output is put at 133.8 billion som, about US$15.9 billion at the official rate of 8.40 som to the dollar. State television led with the figure on Wednesday; as IradOne put it, harvest, power and Sary-Bulak were "leading". It did not say what the number leaves out.
+
+## What the papers show
+
+The ministry names five drivers: the autumn harvest, construction, oil, power exports and the first stage of the Sary-Bulak restart. Three of the five are rents from the ground and the river. Oil, Toktogul power and antimony have long supported the zone's GDP more than wages have, a point the Territorial Statistics Office's own method notes allow. The ministry's release gives no split by sector and no figure for household incomes.
+
+The Sary-Bulak item is the one the record can test. The Antimony Combine's announced programme costs 168 million som in total, about one-eighth of one per cent of the ten-month output. The crushing section at Sary-Bulak is due only for trial running this month, and the flotation section and the Chatkal trioxide shop are scheduled for spring 2027. The Times asked on Wednesday what the ministry counted as the restart's contribution to January–October. The ministry had not replied by press time.
+
+The estimate is also a step down. The Bank of Irad's preliminary figure for January–September was 9.4%. The Times asked the Bank of Irad, whose chairman is Azamat Temirov, why the two estimates differ, and whether they use the same price deflators. It had not replied. The ministry's press secretary, Bekbolot Sherov, presented the ten-month figure as preliminary, to be revised with the full-year accounts in spring.
+
+## What they say
+
+The dollar is the difficulty. Output is counted in som at 8.40, the fixed rate since 17 March 2008. The Bazar-i Kalan changers sell dollars this morning at 11.90. On that rate the same 133.8 billion som comes to about US$11.2 billion, a calculation the Times has made and the ministry has not. The ministry did not say whether it considers the official rate the right measure.
+
+Raisa Akmatova, an economist at Talas State University, said the headline is arithmetically defensible but misleading as a guide to living standards. "Growth measured at the official rate tells you what the state's rents are worth in the state's own money," she said. "It cannot tell you what a nurse's pay buys when her rent is quoted in dollars." She said the ministry should publish incomes alongside output.
+
+Official figures show the gap. The average wage was 3,250 som a month in 2025 and the average pension 1,250. Public pay and pensions are paid in som at 8.40, while rents and imports are priced from the dollar. By the Times's count, state pay has lost about 30% of its dollar value since spring. Consumer prices rose 7.9% in the year to September. No indexation has been announced; the Ministry of Economy's line, repeated through the autumn, is that wages are "set in som and paid in som".
+
+In the Bazar-i Kalan, Mairam Ergeshova, 62, who sells dry goods, said her customers feel none of it. "If the economy grew nine per cent, it grew somewhere I don't shop," she said. "Come back when it grows in my till."
+
+## Why it matters
+
+The Territorial Statistics Office, headed by Gulbarchyn Ryskulova, is the source of the estimate. It publishes the quarterly *Wages and Incomes* bulletin, which covers the ISEZ only. The ministry could say now which sectors produced the 9.1%, what deflator it used and how the figure would look at the bazaar rate. The 2027 draft budget goes to the Mejlis this month, and a year before the vote, a growth rate that cannot be tied to anyone's pay should carry that breakdown with it. The Times does not suggest that any figure has been falsified. The Minister of Economy, Dinara Usupova, whose ministry published the estimate, did not respond to written questions.
