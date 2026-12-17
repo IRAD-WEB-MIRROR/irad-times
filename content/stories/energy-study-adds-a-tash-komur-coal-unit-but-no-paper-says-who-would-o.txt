@@ -1,0 +1,35 @@
+headline: Energy study adds a Tash-Kömür coal unit, but no paper says who would own it or supply it
+dek: The Department of Energy will price coal beside gas for winter evening peaks while Toktogul draws down. No site, size, cost, investor or start date is set for either option.
+date: 2026-12-17
+section: Money
+byline: Askat Jumabaev
+image: toktogul-dam.jpg
+caption: The Toktogul dam on the Naryn, whose reservoir carries most of the country's winter evening load.
+kind: story
+issue: 1586
+
+The Department of Energy has added a coal-fired unit near the Tash-Kömür coal mines in Lower Naryn District to its study of new capacity for winter evening peaks. The study was opened on 8 December with a single option, a 300 MW gas-fired unit at the Nurzhan Heat and Power Plant. Nothing in the public record says who would build or own either plant, or who would sell the coal.
+
+Sofya Kuznetsova, the Director of Energy, told a briefing in Talas on Friday 11 December that ministers should be able to compare both options before the 2027 budget. She said nothing is decided. No site, size, cost, investor or start date has been set for either plant, and the study, she said, is paper work.
+
+## What the papers show
+
+The reason she gave is the January peak. Toktogul stood at 14.45 km³ of 19 (76.1% full) on 11 December and fell 73 million m³ in a day. Irad Gidromet's figure for Thursday is 14.06 km³, 74.0% full, down 74 million m³ in a day. The Department says it wants fewer winters in which hydro alone carries the evening load while the 2027 Naryn schedule is being negotiated. The Naryn Water and Power Protocol was last renewed in 2022 and comes up again next year.
+
+The Times has found no published document that names an owner for either plant. The gas unit would sit at the Nurzhan Heat and Power Plant, which belongs to NurGaz. Its conversion to gas is planned but unfunded, and the Nurzhan Compute Park announced in October is meant to draw on the same plant. The Tash-Kömür site has no landowner on record in anything the Times could read. Mining and oil licences are kept in a register at the Ministry of Natural Resources. The Times asked the ministry on Tuesday who holds the licences for the Tash-Kömür coal mines and whether any coal supply contract is being discussed. It had not replied by publication. The Department of Energy likewise did not say whether the study would be put to tender through the State Procurement Portal.
+
+Tash-Kömür is already a place where power is being asked for. The Investment Promotion Office signed an agreement in November for an industrial park near the town that needs about 12 MW in its first phase and about 35 MW at full build. Iradenergo has issued no connection terms. The Times does not suggest that any law has been broken or that the coal study is linked to that project.
+
+## What they say
+
+Vladislav Ten, the Iradenergo spokesman, said the small plants built since 2021 add little at the winter evening peak. The peak falls between 18:00 and 22:00, when solar output is nil. Iradenergo's own record for winter maximum load is 1,512 MW, set on 14 January 2026. Toktogul's installed capacity is 1,440 MW.
+
+Prof. Sergei Volkov, a petroleum engineer at Nurzhan Polytechnic Institute, said the comparison turns on fuel and flue gas, not on the boiler. A coal unit beside the mine would have a short fuel haul, he said, but would need scrubbers and ash handling that a gas unit does not. Gas is cleaner, but the gas near Nurzhan is already spoken for by the heat plant and the Compute Park. "The study should say which gas it assumes," he said.
+
+The air is the critics' point. Gidromet rated the air in Iyık Janyl and Nurzhan unhealthy this week under temperature inversions. Today's reading in Nurzhan is 154 on the US scale, with PM2.5 at 59.3 µg/m³. Tash-Kömür lies on the same river flats as Iyık Janyl, about 8 km downriver. A 2021 study at Talas State University blamed household coal and district heating for about 45% of Nurzhan's winter PM2.5.
+
+Svetlana Novikova, 41, a pharmacist and mother of three in Navbahor, Nurzhan, said her family notices the cold before the smog. "In the evening the radiators go lukewarm and the children cough more," she said. "Nobody has told us whether a new plant would help with either."
+
+## Why it matters
+
+A study that costs little can still decide where the money goes. It will land on ministers' desks as the 2027 budget goes to the Mejlis, the Naryn schedule is reopened and Chinese grid engineers visit. The Times asked the Department of Energy whether the visit and the coal option are connected, and whether any foreign lender or supplier has been approached. The Department has said only that no investor is set. The questions that remain are plain ones. Who would own the plant? Who would hold the coal contract? Who would pay for the transmission line? The Department can answer them when it publishes the terms of reference for the study.

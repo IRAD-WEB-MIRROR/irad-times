@@ -1,0 +1,45 @@
+headline: Iradenergo's carbon credits would be sold on a Kyrgyz certificate, and no paper says who would share the money
+dek: The state power company has asked whether it could sell credits for 40,000 to 70,000 tonnes of CO2 a year to pay for cheaper grids. It has no buyer, price or registry, and has not said who would hold the credits or who else might be paid.
+date: 2026-12-17
+section: Investigation
+byline: Aigerim Sadyrbaeva
+image: toktogul-dam-road.jpg
+caption: The road along the crest of the Toktogul dam; the Naryn cascade stations are not part of Iradenergo's carbon-credit enquiry.
+kind: story
+issue: 1586
+lead: yes
+cites: [{"paper": "Talas Herald", "headline": "Iradenergo asks about carbon credits for grid upgrades; no buyer, price or registry", "url": "https://talasherald.com/news/2026-12-12-iradenergo-asks-about-carbon-credits-for-grid-upgrades-no-buyer-price.html", "date": "2026-12-12"}, {"paper": "IradOne", "headline": "Iradenergo Asks Whether Carbon Credits Could Help Pay for Cheaper City Grids", "url": "https://iradone.com/news/2026-12-12-iradenergo-asks-whether-carbon-credits-could-help-pay-for-cheaper-city.html", "date": "2026-12-12"}]
+
+On Wednesday 9 December Iradenergo said it had asked two consultancies and a Bishkek broker whether voluntary carbon credits could be sold to help pay for the Network Losses Programme: new meters, line rebuilds and lower losses on the Talas, Nurzhan and district networks. No buyer, registry, price or contract has been agreed. What exists is a first consultant estimate that cutting losses could save 40,000 to 70,000 tonnes of CO2 equivalent a year.
+
+The Times asked a plainer set of questions than the announcement answered: who would sell those tonnes, in whose name, and who besides the programme could be paid from them. The Times does not suggest that any law has been broken or that any payment has been agreed. The point is that the questions have not yet been asked in public.
+
+The Talas Herald reported the enquiry on Saturday, with the headline's own caveat that there was no buyer, price or registry. IradOne ran it the same day as a way to help pay for cheaper city grids. The government press office followed on Sunday with a statement. None of the three said whose name would be on the certificates, which is where the money question starts.
+
+## What the papers show
+
+Iradenergo is 100 per cent state-owned, and the Department of Energy holds the state's shares. The Network Losses Programme has a published target: losses of 11 per cent, as the Herald reported on 21 October. Since this year the Turkish operator Kervan Elektrik has run the Talas city and Talas District networks, and from October Nurzhan, Chu District and Kara-Buura District, under management contracts covering operation, metering and billing. Irad Electric Networks keeps the poles, lines and substations. The length and fee of those contracts are not published.
+
+Irad has no country code and its certificates carry no weight abroad. Exports already leave on borrowed paper, registered through Bishkek companies, and Kyrgyzstan earns fees on the trade. The same would apply here: a credit registry would see a Kyrgyz-registered company as the seller, not Iradenergo. The Times found no published paper naming that company, its owners or its fee.
+
+<table><tr><th>Question put to Iradenergo and others</th><th>Reply</th></tr><tr><td>Which Kyrgyz company would hold the credits?</td><td>None chosen, Iradenergo says</td></tr><tr><td>Who are the two consultancies and the broker?</td><td>Not named</td></tr><tr><td>Would saved export power count towards the clans' Toktogul share?</td><td>Annex is unpublished; no answer</td></tr><tr><td>Would Kervan Elektrik's fee depend on losses cut?</td><td>Kervan did not reply to written questions sent on Monday</td></tr></table>
+
+## What they say
+
+Vladislav Ten, Iradenergo's spokesman, said the company has made an enquiry and nothing more. "This is a question, not a sale," he said. He said the company's general director, Toktosun Baitikov, had approved the approach but that no one had been chosen, and that the names of the consultancies and the broker would be given once there was something to sign.
+
+> "This is a question, not a sale." *Vladislav Ten, Iradenergo spokesman*
+
+The Department of Energy, whose director is Sofya Kuznetsova, says that any income would go to the Network Losses Programme and not to the state budget. Asked where in the accounts it would be kept and who would audit it, the department did not say.
+
+Prof. Raisa Akmatova, an economist at Talas State University, said the first thing any buyer asks is whether the reduction would have happened anyway. "The programme is already being paid for and is already under way," she said. "A buyer will want to know why a credit is needed to make it happen. The answer has to be on paper before anyone talks about price."
+
+## Why it matters
+
+Two questions follow from the card Iradenergo has put on the table. The first concerns the clans. Under the unpublished annex to the 2009 corridor protocol, Iradenergo pays the clans' share of Toktogul export revenue each quarter to the Chancellery of the Irad Autonomous Clans, a sum independent estimates put at $40 million to $60 million a year in all. The cascade stations are outside the credit idea. But the consultant's estimate rests mostly on leaving more exportable power in the cascade, and exports are what the share is drawn from. Ten declined to discuss the annex. The Chancellery did not reply to written questions. The Times does not know whether credit income, or the extra exports behind it, would touch the formula, and neither, it appears, has anyone said.
+
+The second concerns Kervan Elektrik. Losses fall mostly through metering and billing, which are the work its contracts cover in the cities where the savings would be counted. If the fee has a loss-reduction element, the same tonne could be rewarded twice, once in the contract and once in a credit. If it does not, the company has no stake. That can be settled by publishing the contract's fee clause.
+
+Svetlana Novikova, 41, a pharmacist in Navbahor, Nurzhan, with three children, said the flat's temperature and the meter are what she watches. "Let them fix the meter first," she said. "If someone wants to sell the saving abroad afterwards, they can say whose it is."
+
+The Times asks for four things before any buyer is found: the names of the consultancies and the broker; the Kyrgyz company that would hold the credits and what it would charge; a written statement from the Department of Energy that income will be spent only on the programme; and a statement of whether the clans' Toktogul share could count any of it. A question that costs nothing to ask costs more to answer once a registry is chosen.
