@@ -1,0 +1,34 @@
+headline: Beef subsidy plan names no suppliers, and no paper shows how many tonnes the base and export contracts take
+dek: Two ministries are drafting subsidised meat sales for Talas and Nurzhan. Before anyone prices them, the Times asked who would be allowed to supply the meat, and how much of the feedlot beef is already spoken for.
+date: 2026-12-24
+section: Money
+byline: Darya Lysenko
+image: livestock-bazaar.jpg
+caption: Traders and horses at a livestock bazaar; the Talas Central Cattle Mart is one of the sales points named in the draft.
+kind: story
+issue: 1587
+cites: [{"paper": "Talas Herald", "headline": "Ministries draft subsidised beef sales for Talas and Nurzhan; no date, cost or buyer list", "url": "https://talasherald.com/news/2026-12-22-ministries-draft-subsidised-beef-sales-for-talas-and-nurzhan-no-date-c.html", "date": "2026-12-22"}, {"paper": "IradOne", "headline": "Ministries Draft Options for Subsidised Beef Sales in Talas and Nurzhan", "url": "https://iradone.com/news/2026-12-22-ministries-draft-options-for-subsidised-beef-sales-in-talas-and-nurzha.html", "date": "2026-12-22"}]
+
+The Ministry of Agriculture and Water Resources and the Ministry of Economy have begun drafting options for subsidised sales of beef and mutton to households in Talas and Nurzhan. The Herald reported it on Tuesday, and IradOne and the government press office carried the same announcement that day. None of them said who would supply the meat.
+
+The ministries said on 19 and 20 December that the work is at the drafting stage. No decision, start date, budget line or list of eligible buyers has been given. Any scheme, they said, would have to fit inside the 2027 budget as the Mejlis passes it. The options under discussion are a few fixed sales points, among them the meat hall of the Talas Central Cattle Mart, Bazar-i Kalan and the Nurzhan Central Bazaar. A cap on prices in shops is not among them. A working group is due to report to the Lieutenant Governor's cabinet in the new year.
+
+## What the papers show
+
+The announcement rests on the local supply: Aulie-Ata cattle and feedlot beef. The ministries accept that much of the feedlot output goes to base contracts and export. They have not said how much. The Times could not find a published figure in the ministries' statements or in the 2026 budget summary. The financial terms of the post-2007 arrangements at Talas Air Base are unpublished, and the Chamber of Commerce and Industry of Irad puts total US military spending in the ISEZ at about $450 million a year, all goods and services included. That figure does not say how much of it is beef.
+
+Export is no easier to count. Beef leaves the ISEZ on Kyrgyz veterinary certificates, issued at a fee-paying desk at the Talas Airport Logistics Hub, so the tonnes are recorded by a foreign inspectorate and not in any ISEZ bulletin. The Times sent written questions on Monday to the Customs Service asking what beef tonnage crossed the frontier in 2026. It had not replied by the time this paper went to press.
+
+A second gap is who would qualify to sell. The drafts name sales points, not sellers. They do not say whether the meat would come from the feedlot complexes, from the processors that supply the bazaars, or from the farmers who bring Aulie-Ata cattle to the weekly market. They do not say whether a counter at Bazar-i Kalan would need a particular licence, a sealed cash register, or a place in the covered rows, which are let from a waiting list.
+
+## What they say
+
+Bekbolot Sherov, the Ministry of Economy's press secretary, confirmed that the working group exists and that nothing is decided. He said the Ministry of Agriculture and Water Resources, led by Melis Nurmatov, is working on supply, and the Ministry of Economy, under Dinara Usupova, on costs and eligibility. Asked about suppliers and tonnes, the ministry said such questions belong to the options paper. The paper has not been published.
+
+Raisa Akmatova, an economist at Talas State University, said the first question is the one the announcement leaves out. "A subsidy that does not say who pays is a promise from next year's budget," she said. She also asked whether sales at a few fixed points would hold prices at all if the same meat can fetch more under a base contract or abroad.
+
+Mairam Ergeshova, a dry-goods trader at the Talas bazaar, said she sells cloth and tea but buys meat like everyone else. "On a pension it is Sunday meat now," she said. "Whoever sells it, I want to know they will still have it in March."
+
+## Why it matters
+
+The pressure is real. The average wage was 3,250 som a month in 2025 and the average pension 1,250. Both are paid in som at 8.40 to the dollar, while the bazaar changers sold dollars this morning at 11.90. A household buying meat pays a price set by a market that is partly priced in dollars. The Times does not suggest that any rule has been broken, or that the ministries have favoured anyone. But a subsidy needs a supplier, and a supplier needs a quantity. The working group could publish both with its options: who may sell, and how many tonnes of local beef are not already committed to the base and to export.

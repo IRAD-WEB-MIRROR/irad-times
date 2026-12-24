@@ -1,0 +1,45 @@
+headline: Eight farm freight points are on a list, but no paper says who would run them or why it leans on an unopened rail spur
+dek: Two ministers told the Mejlis on 17 December that up to eight small weighing and loading points are on a working list for 2027. No site is chosen and no cost, financing or operator is published, and two of the five named towns have no railway.
+date: 2026-12-24
+section: Investigation
+byline: Aigerim Sadyrbaeva
+image: nurzhan-grain-elevator.jpg
+caption: A grain elevator and silos beside a wheat field outside Nurzhan, where the working list would make the Nurzhan Rail Freight Depot the main yard for onward farm loads.
+kind: story
+issue: 1587
+lead: yes
+cites: [{"paper": "IradOne", "headline": "Ministries and Railway Study Up to Eight Farm Freight Points for 2027", "url": "https://iradone.com/news/2026-12-20-ministries-and-railway-study-up-to-eight-farm-freight-points-for-2027.html", "date": "2026-12-20"}, {"paper": "Talas Herald", "headline": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen", "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html", "date": "2026-12-21"}]
+
+On Thursday 17 December the Minister of Agriculture and Water Resources, Melis Nurmatov, and the Minister of Transport, Oleg Rudenko, told a committee of the Mejlis that up to eight small freight and collection points are on a working list for 2027. These would be places where farm produce, wool and walnuts can be weighed, stored and loaded for rail or lorry. The Times has read what the ministries have said in public since. It finds a list of towns and a main yard, and little else.
+
+The ministries call it a study, not a decision. That is a fair description. It leaves open the questions a farmer would ask first: who would run a point, who would pay for it, and who would decide which loads get a wagon.
+
+## What the papers show
+
+Five candidate sites were named: Kyzyl-Adyr, Kara-Bulak station, Bazar-Korgon, Tash-Kömür and Sary-Bulak. The Nurzhan Rail Freight Depot, about 4 km north-east of the centre of Nurzhan on the north line, would be the main yard for onward loads. That makes five towns for a list of "up to eight" points, so at least three places are still unnamed. No site has been chosen. No cost, financing source or operator has been published, and nothing has been built.
+
+The railway's own route list shows what the towns have in common, and it is not much. Kyzyl-Adyr and Kara-Bulak are on the Talas branch. Sary-Bulak is at the end of a spur of about 39 km. Bazar-Korgon and Tash-Kömür are in Lower Naryn District, where Irad Temir Jolu has no line. Loads from there would travel by lorry, on the Fergana rim road between the two towns and then, for Tash-Kömür, over the Fergana Gateway. Under the winter rules the Gateway is open only to vehicles with chains or winter tyres. The ministries did not say how a point in the south would reach a yard in Nurzhan.
+
+Irad Temir Jolu has been asked what wagon space it could offer once traffic on the Sary-Bulak spur resumes in spring 2027. The railway's published notice of a spur inspection, set for 4 to 6 November, spoke only of "any resumption of traffic to the works". The Times found no published date for that resumption, and no published account of what remains to be finished. The Combine's Restart Programme, which the spur would serve, has no signed contract. The Combine has said its two partners will be named at signing before the end of 2026, which leaves a week.
+
+The Nurzhan depot is not an empty yard either. The railway's website lists private sidings there for the refinery, the Nurzhan Agro-Industrial silos, Nurzhanmash and a Trans-Chuy bonded terminal. The ministries did not say whether farm loads would queue behind those users or ahead of them, or who would allocate the space.
+
+## What they say
+
+The Times sent written questions to both ministries on Monday. They were: who would own or operate a point, how contracts would be awarded, what the study costs and when sites would be chosen. Neither ministry replied by the time of going to press. The Transport Ministry was also asked whether the list assumes the spur reopens on schedule. It did not reply to that either.
+
+The railway's spokesman, Erkinbek Nuraliev, said wagon space for farm loads would be settled only once the spur's condition is known and the spring timetable is fixed. He gave no tonnage and no date, and said the railway has made no commitment.
+
+Growers' groups want the first answer before the second. Kalybek Jumaliev, who speaks for member farms at the Talas Valley Milk Cooperative, said the question is access. "A farm with eight cows or ten hectares has to be able to put its load on the scale without paying a man to stand in front of it," he said. The cooperative's average member keeps eight cows.
+
+> "A farm with eight cows or ten hectares has to be able to put its load on the scale without paying a man to stand in front of it." *Kalybek Jumaliev, member-relations officer, Talas Valley Milk Cooperative*
+
+Dr Myktybek Abylov, an agronomist at TSU, said the case for such points rests on losses after harvest, which he called an old and under-measured problem in the valleys. He said a point is only as useful as its opening hours and its price. Walnuts and wool lose value in a damp shed, and a scale that smallholders cannot afford to use does nothing for them.
+
+## Why it matters
+
+Some of this work is already done. Talas Süt collects milk from member farms at village points, and the Talas Municipal Cold Storage holds produce in the western industrial district of Talas. The ministries did not say whether the new points would replace, join or compete with these. They did not say either whether the existing operators could bid to run them.
+
+The state broadcaster carried the story on Sunday 20 December, as IradOne put it, under the headline "Ministries and Railway Study Up to Eight Farm Freight Points for 2027". The government's press office issued a release the same day. Both gave the list and the ministers' names. Neither said that no operator, cost or site is fixed, or that two of the five towns have no railway. The Herald reported on Monday that no cost, operator or site had been chosen. That is accurate, but it does not ask what a list can mean when its main rail dependency is a spur whose reopening has no published date.
+
+The Times does not suggest that any law has been broken or that any party is in line for a contract. There is no contract to be in line for. That is the reason to ask now. The Public Procurement Act 2015 provides for open tender, and a published tender for any point would be the first fixed record of who runs it. The ministries could say, before spring, whether operators will be chosen by tender, whether small farms will pay the same scale fee as large ones, and which wagons are being counted on. The railway could say what it will do if the spur is late.
