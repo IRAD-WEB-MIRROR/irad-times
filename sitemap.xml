@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://iradtimes.com/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iradtimes.com/img/nurzhan-grain-elevator.jpg</image:loc></image:image><image:image><image:loc>https://iradtimes.com/img/bill-of-sale-1.jpg</image:loc></image:image><image:image><image:loc>https://iradtimes.com/img/times-newsroom.jpg</image:loc></image:image></url>
+  <url><loc>https://iradtimes.com/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://iradtimes.com/img/nurgaz-filling-station.jpg</image:loc></image:image><image:image><image:loc>https://iradtimes.com/img/bill-of-sale-1.jpg</image:loc></image:image><image:image><image:loc>https://iradtimes.com/img/times-newsroom.jpg</image:loc></image:image></url>
+  <url><loc>https://iradtimes.com/2026/12/pump-diesel-held-at-6-10-som-through-the-frost-but-no-paper-explains-w.html</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://iradtimes.com/img/nurgaz-filling-station.jpg</image:loc></image:image></url>
+  <url><loc>https://iradtimes.com/2026/12/a-quarter-of-the-pledges-paid.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/2026/12/us-6-4-million-lake-grant-is-called-a-gift-but-the-text-is-unpublished.html</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://iradtimes.com/img/talas-basin-irrigation.jpg</image:loc></image:image></url>
+  <url><loc>https://iradtimes.com/2026/12/chu-gate-nine-hours-or-six.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/2026/12/publish-the-lake-grant-before-anyone-has-to-guess-what-it-says.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/2026/12/tash-komur-park-signs-residents.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://iradtimes.com/2026/12/housing-list-will-not-shrink.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://iradtimes.com/2026/12/beef-subsidy-plan-names-no-suppliers-and-no-paper-shows-how-many-tonne.html</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iradtimes.com/img/livestock-bazaar.jpg</image:loc></image:image></url>
   <url><loc>https://iradtimes.com/2026/12/rim-water-works-fall-behind.html</loc><lastmod>2026-12-24</lastmod></url>
@@ -132,12 +138,12 @@
   <url><loc>https://iradtimes.com/issue/2024.html</loc><lastmod>2024-12-31</lastmod></url>
   <url><loc>https://iradtimes.com/issue/2025.html</loc><lastmod>2025-12-31</lastmod></url>
   <url><loc>https://iradtimes.com/issue/2026.html</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://iradtimes.com/issue/index.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://iradtimes.com/archive/index.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://iradtimes.com/tips.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://iradtimes.com/staff.html</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iradtimes.com/img/daniyarov.jpg</image:loc></image:image><image:image><image:loc>https://iradtimes.com/img/times-newsroom.jpg</image:loc></image:image></url>
-  <url><loc>https://iradtimes.com/access.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://iradtimes.com/subscribe.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://iradtimes.com/about.html</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://iradtimes.com/img/printers-offset-press.jpg</image:loc></image:image></url>
-  <url><loc>https://iradtimes.com/corrections.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://iradtimes.com/issue/index.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/archive/index.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/tips.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/staff.html</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://iradtimes.com/img/daniyarov.jpg</image:loc></image:image><image:image><image:loc>https://iradtimes.com/img/times-newsroom.jpg</image:loc></image:image></url>
+  <url><loc>https://iradtimes.com/access.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/subscribe.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://iradtimes.com/about.html</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://iradtimes.com/img/printers-offset-press.jpg</image:loc></image:image></url>
+  <url><loc>https://iradtimes.com/corrections.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

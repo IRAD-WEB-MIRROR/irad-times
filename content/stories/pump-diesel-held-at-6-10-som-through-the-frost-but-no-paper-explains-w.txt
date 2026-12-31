@@ -1,0 +1,51 @@
+headline: Pump diesel held at 6.10 som through the frost, but no paper explains why village diesel costs up to 60% more
+dek: The ministry says its price checks found no violations and the Gendarmerie says tanker checks go on. Neither has published a number that would show what the checks cover, or why a litre in the Chatkal villages costs 2.45 to 3.65 som above the city pump.
+date: 2026-12-31
+section: Investigation
+byline: Temirlan Osmonov
+image: nurgaz-filling-station.jpg
+caption: A NurGaz filling station, where the posted price of diesel was 6.10 som a litre on 26 December.
+kind: story
+issue: 1588
+lead: yes
+cites: [{"paper": "Talas Herald", "headline": "Pump diesel held at 6.10 som through the frost; village price 40–60% higher", "url": "https://talasherald.com/news/2026-12-29-pump-diesel-held-at-6-10-som-through-the-frost-village-price-4060-high.html", "date": "2026-12-29"}, {"paper": "IradOne", "headline": "Pump Prices Held Through the Frost: Diesel 6.10 Som, Price Checks Clean", "url": "https://iradone.com/news/2026-12-29-pump-prices-held-through-the-frost-diesel-6-10-som-price-checks-clean.html", "date": "2026-12-29"}]
+
+The hard frost of 23 to 25 December did not move the price at the pump. On 26 December NurGaz stations in Talas, Nurzhan and Iyık Janyl sold diesel at 6.10 som a litre, AI-92 petrol at 5.40 and AI-95 at 5.85. In the Chatkal villages the same litre of diesel cost 8.55 to 9.75 som. That is 2.45 to 3.65 som more, or 40 to 60 per cent.
+
+The cold spell ended with no scheduled power cuts in the three cities, and the Talas–Kyzyl-Adyr marshrutka still charges 30 som, the fare set on 19 October. By the measures the authorities choose to report, supply and prices held. The Times does not suggest that any law has been broken. It asks what the reports leave out.
+
+The Talas Herald reported on Tuesday that pump diesel held and that the village price was 40 to 60 per cent higher. IradOne the same day put the story as pump prices holding and price checks coming back clean; its headline did not carry the village price. The government press office issued a release the same day. None of the three says what explains the gap or what the checks cover.
+
+## What the papers show
+
+The posted pump prices are the only published figures in the story, and they are the same at every city station the Times could check. The checks behind the official line are not published. The Ministry of Economy's press secretary, Bekbolot Sherov, told the Times that inspectors "found no station above the posted price during the cold days".
+
+The Times sent written questions on Monday asking how many stations were visited, whether any were outside the three cities, and whether the checks reach stations or sellers in the villages. Mr Sherov repeated the finding. He gave no count of stations visited and no list. The ministry does not publish either. A finding that no station sold above its posted price says nothing about a village where the posted price is already 8.55 to 9.75 som.
+
+The marshrutka fare is the one price people can check without an inspector. The Talas–Kyzyl-Adyr run went from 24 to 30 som on 19 October, a rise of a quarter, with operators pointing to diesel. It has not moved since, and it was not set against a pump price that has also not moved.
+
+## What they say
+
+Vitaly Gorbunov, a Nurzhan taxi driver, said the board at the pump did not change after the frost. "The price at the pump was the same on Saturday as in November. What changes is the queue, because everyone fills up before a cold night." He said he buys only in the city and has no idea what a litre costs in the hills.
+
+Asylbek Kenjegul uulu, a herder in Toktogul District, does. "Up here nobody pays what the board in Talas says," he said. He buys what he needs for a generator and a pump and, in a hard winter, keeps a drum in reserve. He said sellers do not put a price on a board.
+
+Prof. Sergei Volkov, a petroleum engineer at Nurzhan Polytechnic, said winter diesel has to be a cold-weather grade so it does not thicken in the tank, and that stations in the cities draw it in bulk from the refinery depot. The Nurzhan Oil Refinery is Irad's only refinery, and the ISEZ still imports some products from Kazakhstan in winter. He said haulage up mountain roads, small deliveries and a seller's margin would all add to the price. "But I cannot tell you how much of a 40 to 60 per cent gap that explains without seeing the invoices," he said.
+
+> "Up here nobody pays what the board in Talas says." *Asylbek Kenjegul uulu, herder, Toktogul District*
+
+## Who checks the tankers
+
+The Republican Gendarmerie press office, through Lt. Col. Nurdin Tynaliev, said tanker checks on the roads to the line crossings continue through the winter as usual. The Times asked in writing how many tankers were stopped in December, how many loads were refused and whether the register of fuel tankers created by Executive Directive 2021/09 is open to inspection. The press office did not reply to those questions by the time the paper went to press.
+
+The Times has no new allegation to make. It reported on 14 June 2024, in "A cut of every tank", citing drivers and two former officers, that some line-post commanders take a cut of diesel loads bound for the tribal side. The Gendarmerie called that slander. Its commander is Maj. Gen. Ruslan Toktarov. The Times has not published evidence beyond that report, and nothing it has seen since proves or disproves it.
+
+What is observable is narrower. The Qara-Chik Border Checkpoint, which handles about 1,900 crossings a day, is the only road from the ISEZ into the Chatkal valley. The seasonal gravel road over the Karakoyun and Kara-Buura passes is closed for the winter. Whether the diesel in the upper villages was hauled before the closure or comes another way, the Times could not establish.
+
+## Why it matters
+
+<table><tr><th>Diesel, 26 December</th><th>Som a litre</th></tr><tr><td>NurGaz pumps, Talas, Nurzhan, Iyık Janyl</td><td>6.10</td></tr><tr><td>Chatkal villages</td><td>8.55–9.75</td></tr><tr><td>Gap</td><td>2.45–3.65 (40–60%)</td></tr></table>
+
+A household that burns 100 litres over the winter pays 245 to 365 som more in the Chatkal villages than at a city pump. The average farm worker earned 1,600 som a month in 2025. Pay is in som at 8.40 to the dollar, while many costs move with the street rate of 11.50 to 11.90.
+
+Three papers would answer the question: the list of stations the ministry inspected, with how many were outside the cities; a count of tankers checked and loads refused on the line roads; and a breakdown of haulage and margin for a litre sold in the hills. All three exist inside the ministry or the Gendarmerie. None has been published.
